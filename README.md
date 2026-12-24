@@ -235,6 +235,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/mdecoder24/Leetcode/tree/master/0319-bulb-switcher) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/mdecoder24/Leetcode/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/mdecoder24/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/mdecoder24/Leetcode/tree/master/0836-rectangle-overlap) |
@@ -517,4 +518,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/mdecoder24/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/mdecoder24/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
